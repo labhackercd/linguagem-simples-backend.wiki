@@ -82,9 +82,11 @@ Os bugs seguirão o formato padrão no projeto: Bug-< Nome do bug> e dentro dele
 
 ### 4.3 Política de Merging
 O histórico deve ser sempre limpo e simples. Dito isso, antes de realizar o merge, deve ser feito o rebase na branch que receberá as alterações:
+    
     [meu-branch] $ git fetch
     [meu-branch] $ git rebase origin/master
     # então merge
+
 Isto resulta em um branch que pode ser diretamente aplicado no final do branch "dev" e resulta em um histórico bem simples.
 Se seu branch inclui mais de um commit, não faça merge como um branch avançado:
 
@@ -93,6 +95,7 @@ Se seu branch inclui mais de um commit, não faça merge como um branch avançad
     
     # ruim
     $ git merge meu-branch
+
 Se o pull request for aceito pelo Github, usar o _squash and merge_ ao invés do _merge_.
 ### 4.4 Política de Aprovação do Código
 Após o término da funcionalidade, seja ela um caso de uso ou uma história de usuário, o membro responsável por tal funcionalidade deve integrar a branch da funcionalidade a branch dev e requerer um pull request da dev para a branch principal (master), onde o nome do pull request deverá ser igual ao nome da funcionalidade desenvolvida.
@@ -104,10 +107,12 @@ As issues do github serão usadas para se ter um maior controle sobre o que se �
 
 Na metodologia tradicional as issues serão cadastradas usando o seguinte padrão: UC< número do caso de uso conforme foram priorizados >-< Descrição breve composta pelo nome do caso de uso sempre iniciado com letra maiúscula e em inglês >.
 
-Exemplo : "UC01-UseCase".
+* Exemplo : "UC01-UseCase".
+
 Na metodologia ágil também serão cadastradas as tasks e os critérios de aceitação de cada história de usuário, além dessa ser especificada em voz de usuário. A especificação da história de usuário seguirá o seguinte padrão: Eu, como desejo , para .
 
-Exemplo: “Eu, como gerente, desejo cadastrar novos produtos, para manter meu estoque sempre atualizado.”
+* Exemplo: “Eu, como gerente, desejo cadastrar novos produtos, para manter meu estoque sempre atualizado.”
+
 O nome das issues seguirão o padrão de histórias de usuário.O formato será: US< número da história>-< Nome definido para a história pela equipe >.
 
-Exemplo : "US01-UserStories".
+* Exemplo : "US01-UserStories".
