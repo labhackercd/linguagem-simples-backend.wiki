@@ -7,7 +7,8 @@
 
 **Introdução**
 
-1. [Finalidade](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_1)
+1. [Introdução]https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1-introdu%C3%A7%C3%A3o
+    * 1.1 [Finalidade](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_1)
     * 1.2 [Escopo](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_2)
     * 1.3 [Visão Geral](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_3)
     * 1.4 [Definições, Acrônimos e Abreviações](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_4)
