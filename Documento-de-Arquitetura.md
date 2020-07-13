@@ -17,34 +17,34 @@
 
 3. [Representação de Arquitetura](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#3)
     
-* 3.1 (/#3.1) Metas 
+* 3.1 [Metas](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#3_1)  
     
-* 3.2 (/#3.2) Restrições 
- 
-4. [Visão de Caso de Uso](/#4)
+* 3.2 [Restrições](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#3_2)  
+   
+4. [Visão de Caso de Uso](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#4)
 
+* 4.1 [Atores](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#4_1)
+* 4.2 [Diagrama de Casos de Usos](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#4_2)
+* 4.3 [Descrições de Casos de usos](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#4_3)
 
-## Visão de Caso de Uso
+5. [Visão Lógica](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#5)
 
-### 4.1 Atores
-### 4.2 Diagrama de Casos de Usos
-### 4.3 Descrições de Casos de usos
+* 5.1 [Visão Geral](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#5_1)
+* 5.2 [Visão de Implantação](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#5_2)
+* 5.3 [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#5_3)
 
-## Visão Lógica
-### 5.1 Visão Geral
-### 5.2 Visão de Implantação
-### 5.3 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+6. [Desempenho](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#6)
 
-## Desempenho
-
-##Qualidade
+7. [Qualidade](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#7)
 
 ## 1. Introdução
+
 ### 1.1 Finalidade
 
 Este documento tem como objetivo apresentar a arquitetura escolhida para a aplicação do Receituário Médico. Para isso utilizamos diferentes características do projeto como casos de usos, restrições e requisitos, qualidade, desempenho dentre outros para justificar as decisões arquiteturais tomadas pela equipe de desenvolvimento na definição do escopo.
 
 ### 1.2 Escopo
+
 Serão descritos neste documento, os componentes de software, padrões, plataformas de desenvolvimento e frameworks utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília.
 
 ### 1.3 Visão Geral
