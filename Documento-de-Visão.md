@@ -38,7 +38,7 @@ Este projeto tem como finalidade um painel interativo para criação, edição e
 
 ##### 1.3<a name=1_3> Definições, acrônimos e abreviações</a>
 
-* SEMID - Secretaría de Mídias Digitais
+* SEMID - Secretaria de Participação, Interação e Mídias Digitais
 * LABHacker - Laboratório Hacker da Câmara dos Deputados
 
 ##### 1.4 <a name="1_5"> Visão geral</a>
@@ -63,7 +63,7 @@ O projeto Linguagem Simples oferecerá uma automatização do processo de busca 
 
 ##### 2.2 <a name="2_2"> Descrição do problema</a>
 
-|**O problema de**| **cobertura de transmissão de uma sessão** |
+|**O problema de**| **cobertura de transmissão de uma sessão de maneira simples para o cidadão** |
 |:---|:---|
 |**afeta**| O jornalista servidor da SEMID |
 |**cujo impacto é**| tempo que se gasta para organizar e cobrir uma sessão |
