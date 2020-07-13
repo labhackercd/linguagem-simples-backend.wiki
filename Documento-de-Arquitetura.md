@@ -7,13 +7,13 @@
 
 **Introdução**
 
-1. [Finalidade](/#1_1)
-    * 1.2 Escopo
-    * 1.3 Visão Geral 
-    * 1.4 Definições, Acrônimos e Abreviações 
-    * 1.5 Referências
+1. [Finalidade](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_1)
+    * 1.2 [Escopo](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_2)
+    * 1.3 [Visão Geral](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_3)
+    * 1.4 [Definições, Acrônimos e Abreviações](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_4)
+    * 1.5 [Referências](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#1_5)
 
-2. [Visão Geral](/#2)
+2. [Visão Geral](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura#2)
 
 3. [Representação de Arquitetura](/#3)
     * 3.1 (/#3.1) Metas 
@@ -29,6 +29,8 @@ Visão Lógica
 5.1 Visão Geral
 5.2 Visão de Implantação
 5.3 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+***
+
 Desempenho
 Qualidade
 1. Introdução
