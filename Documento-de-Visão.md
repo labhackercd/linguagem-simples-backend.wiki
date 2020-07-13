@@ -10,7 +10,6 @@
 2. [Posicionamento](#2)
   - 2.1 [Oportunidade de Negócio](#2_1)
   - 2.2 [Descrição do Problema](#2_2)
-  - 2.3 [Instrução de Posição do Produto](#2_3)
 3. [Descrições da parte interessada e dos Usuários](#3)
   - 3.1 [Resumo dos Usuários](#3_1)
   - 3.2 [Ambiente do Usuário](#3_2)
@@ -27,21 +26,22 @@
 
 ___
 
-### 1.<a name="1">Introdução</a>
+### 1.<a name="1"> Introdução</a>
 
-##### 1.1<a name ="1_1">Propósito</a>
+##### 1.1<a name ="1_1"> Propósito</a>
 
 O documento presente tem a finalidade de apresentar e estabelecer uma visão ampla sobre a aplicação Linguagem Simples de modo a deixar claro sua proposta, características e utilidade.
 
-##### 1.2<a name="1_2">Escopo</a>
+##### 1.2<a name="1_2"> Escopo</a>
 
-Este projeto tem como finalidade suprir a necessidade de gerenciar de maneira simples as publicações que farão parte do acompanhamento ao vivo do plenário.
+Este projeto tem como finalidade um painel interativo para criação, edição e gestão de publicações do ACOMPANHE, com acesso rápido a informações e conteúdos produzidos pela casa e por canais de interesse.
 
-##### 1.3<a name=1_3>Definições, acrônimos e abreviações</a>
+##### 1.3<a name=1_3> Definições, acrônimos e abreviações</a>
 
-* EX - Exemplo
+* SEMID - Secretaría de Mídias Digitais
+* LABHacker - Laboratório Hacker da Câmara dos Deputados
 
-##### 1.4 <a name="1_5">Visão geral</a>
+##### 1.4 <a name="1_5"> Visão geral</a>
  Este documento é dividido em 7 tópicos descrevendo os detalhes das características do software proposto.
 Sendo dividido em:
 
@@ -54,26 +54,20 @@ Sendo dividido em:
 
 ___
 
-### 2. <a name="2">Posicionamento</a>
+### 2. <a name="2"> Posicionamento</a>
 
-##### 2.1 <a name="2_1">Oportunidade de Negócio</a>
+##### 2.1 <a name="2_1"> Oportunidade de Negócio</a>
+Atualmente, um jornalista servidor da SEMID tem dificuldade para encontrar rapidamente os conteúdos que são necessários para realizar a cobertura em tempo real de uma sessão de plenário ou comissão.
 
-##### 2.2 <a name="2_2">Descrição do problema</a>
+O projeto Linguagem Simples oferecerá uma automatização do processo de busca e publicação dos conteúdos referentes a uma cobertura de transmissão da sessão de plenário ou comissão.
 
-|**O problema de**||
+##### 2.2 <a name="2_2"> Descrição do problema</a>
+
+|**O problema de**| **cobertura de transmissão de uma sessão** |
 |:---|:---|
-|**afeta**| |
-|**cujo impacto é**|  |
-|**uma boa solução seria**| |
-
-##### 2.3 <a name="2_3">Instrução de Posição do Produto</a>
-
-|**Para** ||
-|:---|:---|
-|**Que** | |
-|**Dashboard Linguagem Simples**| |
-|**Que**|faz o gerenciamento de prescrições e fornece uma interface de contato entre o profissional de saúde e o paciente |
-
+|**afeta**| O jornalista servidor da SEMID |
+|**cujo impacto é**| tempo que se gasta para organizar e cobrir uma sessão |
+|**uma boa solução seria**| um sistema que possibilitasse de maneira simples fácil gerenciar e cobrir uma sessão  de plenária ou comissão|
 ___
 
 ### 3. <a name="3">Descrições da parte interessada e dos Usuários</a>
@@ -81,15 +75,18 @@ ___
 
 Nome|Descrição|Responsabilidade
 --|--|--
-
+Equipe de Desenvolvimento | Desenvolvedores do LABHacker. | Gestão, Desenvolvimento, Testes, Documentação e Implementação do Software.
+_Product Owner Interno_ | Servidor da Câmara dos Deputados alocado no LABHacker | Entender as regras de negócios internas da Câmara dos Deputados e remover empecilhos de negócios
+_Product Owner Externo_| Servidor da Câmara dos Deputados alocado no SEMID| Esclarecer os requisitos, validar o software e resolver problemas de negócio junto com o _Product Owner Interno_. 
+Cliente | Jornalistas servidores da Câmara do Deputados alocados na SEMID	| Esclarecer os requisitos e validar o software.
 
 
 ##### 3.1 <a name="3_1">Resumo dos Usuários</a>
 
 Nome|Descrição
 -|-
-|.
-|.
+Jornalista| Pessoa que realiza a cobertura da sessão de plenário ou comissão 
+Administrador | Pessoa que realiza configurações na ferramenta de dashboard
 
 ##### 3.2 <a name="3_2">Ambiente do Usuário</a>
 
@@ -105,19 +102,30 @@ Representante|Erivânio Vasconselos, João Paulo, Teógenes Moura, Thiago Noguei
 **Responsabilidade**|Desenvolvimento, Testes, Documentação, Implementação do *software* e Gerenciamento.
 **Critérios de Sucesso**|Finalizar o desenvolvimento e realizar entrega do *software* em tempo estipulado.
 **Envolvimento**|Alto.
+**Problemas/Comentários**| Um dos envolvidos nessa área será responsável por ser o _Scrum Master_ e remover os empecilhos da equipe de desenvolvimento
 
 
+###### 3.3.2 _Product Owner Interno_
 
-###### 3.3.2 Cliente
-
-Representante|
+Representante| Frederico Schmidt
 -|-
-**Descrição**|.
-**Tipo**|
-**Responsabilidade**|Estabelecer os requisitos e validar o *software*.
+**Descrição**| É o responsável do LABHacker por gerir e acompanhar toda a parte de negócio
+**Tipo**| Servidor da Câmara dos Deputados alocado no LABHacker
+**Responsabilidade**|Auxilia a entender as regras de negócio interna, validar o *software* e remove empecilhos negociais.
+**Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos e auxiliar o time de desenvolvimento removendo barrerias relacionadas ao negócio.
+**Envolvimento**|Alto.
+**Problemas/Comentários**| Por negociar com diversas outras áreas pode acabar tendo o planejamento atrasado pelo fluxo de trabalho de outras áreas
+
+###### 3.3.3 Product Owner Externo
+
+Representante| Carolina Lindem
+-|-
+**Descrição**| É o demandante da solução
+**Tipo**| Servidor da Câmara dos Deputados alocado na SEMID
+**Responsabilidade**|Estabelecer os requisitos, validar o *software* e resolver demandas internas que sejam de negócio.
 **Critérios de Sucesso**|Conseguir passar de maneira clara os requisitos.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|-
+**Problemas/Comentários**| Por se tratar de uma pessoa de outro setor, pode ser que exita incompatibilidade de horário para reunião
 
 
 ##### 3.4 <a name="3_4">Perfis dos Usuários</a>
@@ -126,13 +134,17 @@ Representante|
 
 Representante|Jornalistas.
 -|-
-**Descrição**|.
-**Tipo**|.
-**Responsabilidade**|-
-**Critérios de Sucesso**|.
+**Descrição**| Pessoa responsável por cobrir a sessão de plenário ou comissão
+**Critérios de Sucesso**| Usuário conseguir de maneira simples e rápida realizar uma cobertura em tempo real.
 **Envolvimento**|Alto.
-**Problemas/Comentários**|.
 
+###### 3.4.2 Administrador
+
+Representante| Administrador.
+-|-
+**Descrição**| Pessoa responsável por definir quais serão os materiais que serão publicados relacionado a cobertura
+**Critérios de Sucesso**| Usuário conseguir de maneira simples e rápida realizar uma cobertura em tempo real.
+**Envolvimento**|Alto.
 
 
 ##### 3.5 <a name="3_5">Principais Necessidades dos Usuários ou dos Envolvidos</a>
@@ -150,6 +162,12 @@ ___
 ### 5. <a name="5">Recursos do Produto</a>
 
 O sistema oferece as seguintes funcionalidades aos usuários:
+
+* Facilitar, para o jornalista , o envio de informações relacionadas a cobertura de uma sessão de plenário ou comissão;
+* Facilitar, para o administrador, gerenciamento de conteúdo enviado pelos jornalistas;
+* Facilitar, para o administrador, a publicação de informações relacionadas a cobertura de uma sessão de plenário ou comissão;
+* Otimizar o tempo gasto pelo administrador durante a cobertura de uma sessão de plenário ou comissão;
+* Disponibilizar para o administrador uma maneira fácil de acompanhar o Twitter de alguns deputados específicos.
 
 
 ___
