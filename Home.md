@@ -10,12 +10,12 @@ Bem vindo a wiki do projeto Linguagem simples.
 |Thiago Nogueira| [@thiagonf](https://github.com/thiagonf)|
 
 ## Equipe de designer
-|               Membro              |      Behance      |
+|               Membro              |      Instagram      |
 |:---------------------------------:|:-----------------:|
 |João Victor|[]()|
 
 A seguir estão os links dos documentos que foram criados para nortear o desenvolvimento do projeto Linguagem Simples:
 
-*[Documento de Visão]()
-*[Documento de Arquitetura]()
-*[Documento de Gestão e Configuração de Software]()
+* [Documento de Visão](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Vis%C3%A3o)
+* [Documento de Arquitetura](https://github.com/labhackercd/linguagem-simples/wiki/Documento-de-Arquitetura)
+* [Documento de Gestão e Configuração de Software](https://github.com/labhackercd/linguagem-simples/wiki/Plano-de-Gerenciamento-e-Configura%C3%A7%C3%A3o-de-Software)
