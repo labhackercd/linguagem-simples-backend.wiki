@@ -42,11 +42,11 @@
 
 ### 1.1 Finalidade
 
-Este documento tem como objetivo apresentar a arquitetura escolhida para a aplicação do Receituário Médico. Para isso utilizamos diferentes características do projeto como casos de usos, restrições e requisitos, qualidade, desempenho dentre outros para justificar as decisões arquiteturais tomadas pela equipe de desenvolvimento na definição do escopo.
+Este documento apresenta e explica as principais decisões de arquitetura tomadas para o projeto Linguagem Simples, do Laboratório Hacker da Câmara dos Deputados. Abordamos a escolha de utilizar o Django REST Framework em conjunto com o ReactJS, e explicamos o porque se trata de uma arquitetura que permite o baixo acoplamento dos módulos e a fácil reutilização de código, além da possibilidade de oferecer código mais fácil de ser dado manutenção por outros agentes que não os próprios desenvolvedores.
 
 ### 1.2 Escopo
 
-Serão descritos neste documento, os componentes de software, padrões, plataformas de desenvolvimento e frameworks utilizados para o desenvolvimento do sistema que tem como foco auxiliar os profissionais da saúde durante a prescrição de medicamentos, exames e orientações. O documento explora a arquitetura para o sistema explicitando suas características como metas e restrições arquiteturais desenvolvido por alunos da disciplina de Métodos de Desenvolvimento de Software da Universidade de Brasília.
+O escopo deste documento é apresentar a arquitetura utilizada para o projeto Linguagem Simples da Câmara dos Deputados, incluindo frameworks de desenvolvimento e testes utilizadas, assim como interfaces de comunicação (APIs, por exemplo) entre as partes integrantes do projeto.
 
 ### 1.3 Visão Geral
 
@@ -72,7 +72,6 @@ Qualidade: Descreve como a escolha da arquitetura do software contribui para os 
 
 MTV - Model-Template-View.
 MVC - Model-View-Controller.
-Profissionais de saúde - A quem compete prescrever medicamentos, exames ou recomendações.
 
 ### 1.5 Referências
 
@@ -84,89 +83,49 @@ BATISTA, Matheus; ARAÚJO, Igor; WILLER, Guilherme; OLIVEIRA, Vinícius; BARCELO
 
 ## 2. Representação de Arquitetura
 
-O MVC é um padrão de arquitetura que separa a implementação das funcionalidades em camadas chamadas Model, View, Controller.
-Model : Responsável pela gerência dos dados, lógica de aplicação e regras de negócio referente ao banco de dados do sistema.
-View : Responsável pela interação com o usuário, define elementos de interface como botões, imagens, tabelas entre outros.
-Controller : Responsável por receber requisições do usuário e comandar ações dentro do sistema. A controller é responsável por integrar a view e a model. Nesta camada existem os comando de manipulações de informações (enviando e recebendo requisições da model e renderizando para a view) além das regras de negócios referentes a manipulações do sistema.
-A arquitetura do Django, de acordo com o DjangoBook, segue o padrão MVC da sua própria maneira como MTV. Na arquitetura MTV as os pacotes funcionam da seguinte maneira:
-Model: É na model onde se define o banco de dados, seu comportamento, suas classes, métodos e leitura e escrita bem como suas validações. Nesta camada também é definida algumas regras de negócio referentes a manipulações do banco de dados, ou seja, a model é a camada que concentra tudo referente ao banco de dados e seu comportamento na aplicação.
-Template: Esta camada é a interface do usuário, nela contém apenas como será apresentado as informações enviadas pela view além de comunicar para a mesma as interações do usuário com a aplicação.
-View: A view é uma ponte entre a model e o template. Nesta camada é implementado a lógica de comunicação da aplicação com a model além de direcionar as informações que serão apresentadas para o template correto.
+Para o projeto Linguagem Simples, a arquitetura definida pelas equipes de frontend e backend consiste na utilização da Django REST Framework como API para definição de regras de negócios e interação com banco de dados e o ReactJS para a camada de apresentação. A autenticação será feita por meio de JSON web tokens, que serão guardados no cliente e validados pelo servidor quando uma requisição for feita pelo usuário.
 
-MTV
-
-Figura 1- Diagrama do um MTV, retirado no site em 03/09/2017.
+O Django utiliza o padrão MVC(Model-View-Controller), adaptado como MVT (Model-View-Template), conforme documentado neste link (https://docs.djangoproject.com/en/)
 
 ## 3. Restrições e Metas de Arquitetura
+
 ### 3.1 Metas
-O sistema deve garantir a privacidade dos dados inseridos em seu banco de dados, ele deve ser eficiente e conseguir responder às requisições em poucos segundos. Ela também deverá atender aos requisitos não funcionais, como o estruturamento de código, para que assim seja garantida a manutenibilidade do sistema.
+
+A arquitetura colocada acima tem como intenção o baixo acoplamento das diferentes partes do sistema, de modo a garantir a resiliência de cada uma em caso de falhas. Além disso, a velocidade com a qual o software é executado para o usuário final também é uma preocupação, de modo que a escolha do ReactJS como biblioteca de frontend tem por objetivo reduzir a quantidade de dados em cada requisição, pois após a primeira cada requisição é meramente uma chamada a API de backend, sem o envolvimento de páginas HTML em cada resposta do servidor como em arquiteturas como a LAMP.
 
 ### 3.2 Restrições
-O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a framework de desenvolvimento web Django, versão 1.11.4, com modelo MTV (adaptação da implementação do modelo MVC no framework Django). A conexão com a internet deverá ser obrigatória e a aplicação também deverá ser responsiva.
+
+O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Firefox 55, Opera 47 e Microsoft Edge. O desenvolvimento do mesmo será feito na linguagem de programação Python, versão 3.6, com a framework de desenvolvimento web Django, com modelo MTV (adaptação da implementação do modelo MVC no framework Django). Além disso, utilizaremos a linguagem Javascript e a biblioteca ReactJS. A aplicação está sendo pensada para uso primário no Desktop. 
 
 ## 4. Visão de Caso de Uso
+
 ### 4.1 Atores
 
-Profissionais da Saúde	Os profissionais da saúde estarão aptos a se cadastrarem no sistema e convidarem pacientes para a utilização do mesmo. Eles farão a geração de receitas, terão a possibilidade de criar padrões personalizados para facilitar essa geração e, ainda, terão a viabilidade de consulta a outros receituários, assim como a marcação desses como favoritos. Os profissionais terão acesso a uma plataforma de comunicação com os pacientes.
-Pacientes	Os pacientes poderão se cadastrar no sistema, em conformidade com o convite recebido do profissional competente. Terão a possibilidade de comunicação com os profissionais da saúde, poderão enviar exames aos mesmos e consultar o histórico de receitas, assim como fazer a visualização das mesmas e dos seus respectivos exames.
+Repórteres - São os jornalistas que estarão acompanhando o dia a dia das discussões da casa e enviarão materiais para serem postados no dashboard. Utilizarão primariamente o celular para enviar conteúdo.
+
+Editores - Membros da equipe com acesso de edição ao dashboard, o que significa que terão o poder de fazer a curadoria dos materiais que serão disponibilizados aos usuários, o que engloba tanto os fornecidos pelos repórteres quanto as fontes externas de informação (por exemplo, o Twitter). 
 
 ### 4.2 Diagrama de Casos de Usos
-Diagrama de Casos de Uso
-
-Figura 2 - Diagrama de caso de uso do sistema Receituário Médico
 
 ### 4.3 Descrições de Casos de Uso
 
-Caso de Uso	Descrição
-UC01 - Manter Profissional de Saúde	Este caso de uso permite ao profissional da saúde a criação, edição ou exclusão do seu cadastro.
-UC02 - Manter Paciente	Este caso de uso permite aos pacientes a criação e edição do seu cadastro.
-UC03 - Realizar Login	Este caso de uso permite a profissionais da saúde e pacientes a realização de login e logout, ou seja, permite a entrada e saída do sistema.
-UC04 - Pesquisar Receituário	Este caso de uso permite que o usuário profissional da da saúde faça pesquisas pelos receituários existentes na base de dados do sistema.
-UC05 - Favoritar Receituário	Este caso de uso permite que o profissional da saúde marque como favoritos receituários pesquisados.
-UC06 - Convidar	Este caso de uso permite que profissionais da saúde convidem pacientes a se cadastrarem no sistema.
-UC07 - Conversar	Este caso de uso oferece uma plataforma de comunicação entre profissionais da saúde e pacientes.
-UC08 - Enviar Exames	Este caso de permite que os pacientes enviem seus exames aos profissionais da saúde por meio do receituário.
-UC09 - Consultar Histórico	Este caso de uso permite aos pacientes a realização de consultas ao seu histórico de receituários.
-UC10 - Visualizar Exames	Este caso de uso possibilita aos pacientes a visualização dos seus exames.
-UC11 - Visualizar Receitas	Este caso de uso possibilita aos pacientes a visualização das suas receitas.
-UC12 - Manter Recomendação	Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de uma recomendação.
-UC13 - Manter Medicamento	Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de um medicamento.
-UC14 - Manter Exame	Este caso de uso permite ao profissional da saúde a criação, edição, listagem ou exclusão de uma exame.
-
 ## 5. Visão Lógica
+
 ### 5.1 Visão Geral
 As principais classes do ponto de vista da arquitetura do software e as implementações das funcionalidades são divididas pacotes que representam as camadas do modelo MTV. A divisão em pacotes está representada no diagrama abaixo.
 
 ### 5.2 Visão de Implantação
 Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da arquitetura do sistema.
 
-Pacotes Pacote Pacote Pacote Pacote Pacote Pacote Pacote Figura 3 - Diagrama de pacotes do sistema Receituário Médico
-
-Model
-Pacote	Nome	Descrição
-recipe	Prescription	Classe que representa os dados gerais da receita médica.
-Medication	Classe que representa os dados de medicamentos na aplicação.
-Exam	Classe que representa os dados de exames na aplicação.
-Recommendation	Classe que representa os dados de recomendações médicas na aplicação.
-user	User	Classe abstrata que representa os dados gerais de usuários da aplicação comuns a médico e paciente.
-Doctor	Classe filha de User que representa os dados de médico na aplicação.
-Patient	Classe filha de User que representa os dados de paciente na aplicação.
-messenger	Message	Classe responsável pela comunicação entre profissionais da saúde e pacientes.
-File	Contém as informações do arquivo no banco de dados da aplicação.
-View
-Pacote	Nome	Descrição
-recipe	PrescriptionView	Classe responsável por realizar as ações da prescrição, contém os métodos e interage com o banco de dados.
-user	UserView	Classe abstrata que contém as funcionalidades básicas de um usuário e seus atributos.
-PatientView	Contém as funcionalidades do paciente.
 ### 5.3 Design Significativo do Ponto de Vista da Arquitetura
 Descrição das principais camadas do sistema e suas classes:
 
 Diagrama de Classes
 
-Figura 4 - Diagrama de classes do sistema Receituário médico
-
 ## 6. Desempenho
-O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas.
+
+O desempenho do sistema será afetado por fatores como a velocidade da conexão do usuário com a internet, a quantidade de requisições sendo realizadas e a quantidade de filtros utilizados durante as buscas. Além disso, também afetarão o desempenho do programa o tempo de resposta de APIs externas e a quantidade de informação colocada no sistema pelos repórteres.
 
 ## 7. Qualidade
-O padrão de arquitetura MTV organiza as camadas da aplicação de forma que elas se tornem mais independentes, ou seja, cada camada possui sua responsabilidade. A estruturação do código e implementação deverá ser compreensível e organizada de modo a possibilitar uma melhor visualização de onde se encontra cada aspecto do produto e a implementação de cada caso de uso.
+
+O baixo acoplamento proporcionado pelas várias partes da ferramenta provem um código de fácil manutenabilidade e refatoração, caso preciso. O modelo MVT aplicado pelo backend permite a separação de responsabilidades entre as camadas de interação com banco de dados e de regras de negócios, enquanto a parte visual implementada pelo React faz requisições específicas para cada parte da aplicação, de modo a reduzir chamadas que requisitam dados a mais do que o necessário ou a menos. 
