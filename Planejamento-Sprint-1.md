@@ -38,10 +38,10 @@ Além dos estudos realizados nesta primeira _sprint_, foi dedicado um tempo para
 
 ## 3. Sprint Stories
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o gerenciamento de contêineres com _Kubernets_.
+SP01 - Eu, como desenvolvedor, desejo estudar um pouco sobre o gerenciamento de contêineres com _Kubernets_.
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação usando _JTW_ e _React_.
+SP02 - Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação usando _JTW_ e _React_.
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação _JWT_ e _Django_.
+SP03 - Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação _JWT_ e _Django_.
 
-Eu, como designer, desejo construir um protótipo de alta fidelidade e validar com o usuário.
+SP04 - Eu, como designer, desejo construir um protótipo de alta fidelidade e validar com o usuário.
