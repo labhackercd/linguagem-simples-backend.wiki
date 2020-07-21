@@ -28,7 +28,7 @@ A seguir estão os links dos documentos que foram criados para nortear o desenvo
 Foi adotado no projeto uma metodologia ágil adaptada para que encaixava com as necessidades do time de desenvolvimento. O projeto foi pensado para acontecer em _sprints_ semanais. Os papéis da metodologia também precisaram ser adaptados para atender a composição do time, visto que o gestor atribuído a este projeto detém um conhecimento maior na área de negócios, logo foi acordado entre todos que ele assumisse um papel de _Produt Owner Interno_ que entregaria os requisitos e priorização dos mesmos em conversa direta com o _Produc Owner Externo_.
 
 ## _Sprint Backlog_ 
-O planejamento da _sprint _irá acontecer todas as segundas-feiras às 10:00 com a equipe de desenvolvimento, _Scrum Master_, _Product Owner_ Interno. Nesta reunião serão definidas e priorizadas quais features serão entregue dando origem ao _Sprint Backlog_
+O planejamento da _sprint_ irá acontecer todas as segundas-feiras às 10:00 com a equipe de desenvolvimento, _Scrum Master_, _Product Owner_ Interno. Nesta reunião serão definidas e priorizadas quais features serão entregue dando origem ao _Sprint Backlog_
 
 ## _Dailys_ 
 No decorrer da semana serão realizadas _dailys_ serão realizadas no horário de 10 horas para verificar o andamento do projeto com a equipe de desenvolvimento, o principal objetivo desta reunião é que todos respondam três perguntas, sendo elas:
