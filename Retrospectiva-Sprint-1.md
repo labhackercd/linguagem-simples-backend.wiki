@@ -14,12 +14,14 @@
 
 ### 1.1 Fechamento da _Sprint_
 
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/historias1.png)
 
 
 Todas as histórias planejadas para a _sprint_ foram concluídas. As histórias planejadas tinham a intenção de prover conhecimento para a equipe de desenvolvimento, sendo chamado de _spikes_.
 
 ### 1.2 Retrospectiva
 
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva1.png)
 
 
 ### 2. Análise do _Scrum Master_
