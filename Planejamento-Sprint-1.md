@@ -32,16 +32,16 @@
 
 ## 2. Priorização
 
-<p align="justify"> A _sprint_ foi acordada entre o time de desenvolvimento e o designer que este tempo seria para estudar ferramentas e abordagens que podem servir de base para resolver problemas que possam surgir no desenvolvimento desta aplicação. Este acordo foi feito também devido a necessidade de se validar e refinar o protótipo de alta fidelidade que estava sendo testado com os usuários. O Designer de produto, juntamente com dois desenvolvedores de utilizaram algumas horas desta _sprint_ para coletar _feedbacks_ antes de começar a escrever as histórias de usuário para montar o _backlog_ do produto</p>
+A _sprint_ foi acordada entre o time de desenvolvimento e o designer que este tempo seria para estudar ferramentas e abordagens que podem servir de base para resolver problemas que possam surgir no desenvolvimento desta aplicação. Este acordo foi feito também devido a necessidade de se validar e refinar o protótipo de alta fidelidade que estava sendo testado com os usuários. O Designer de produto, juntamente com dois desenvolvedores de utilizaram algumas horas desta _sprint_ para coletar _feedbacks_ antes de começar a escrever as histórias de usuário para montar o _backlog_ do produto
 
-<p align="justify">Além dos estudos realizados nesta primeira _sprint_, foi dedicado um tempo para a construção de documentos que irão nortear o processo de desenvolvimento desta solução. Foram construídos os seguintes documentos: Documento de Visão, Documento de Arquitetura e Documento de Gerência e Configuração de Software. Estes documentos fundamentam as principais características presentes na aplicação, deixando de maneira transparente para futuros desenvolvedores que venham a mexer com este projeto.</p>
+Além dos estudos realizados nesta primeira _sprint_, foi dedicado um tempo para a construção de documentos que irão nortear o processo de desenvolvimento desta solução. Foram construídos os seguintes documentos: Documento de Visão, Documento de Arquitetura e Documento de Gerência e Configuração de Software. Estes documentos fundamentam as principais características presentes na aplicação, deixando de maneira transparente para futuros desenvolvedores que venham a mexer com este projeto.
 
 ## 3. Sprint Stories
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o gerenciamento de containers com Kubernets.
+Eu, como desenvolvedor, desejo estudar um pouco sobre o gerenciamento de contêineres com _Kubernets_.
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação usando JTW e React.
+Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação usando _JTW_ e _React_.
 
-Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação JWT e Django.
+Eu, como desenvolvedor, desejo estudar um pouco sobre o autenticação _JWT_ e _Django_.
 
 Eu, como designer, desejo construir um protótipo de alta fidelidade e validar com o usuário.
