@@ -1,8 +1,8 @@
 **Número da _Sprint_**: 1
 
-**Data de Início**: 13/07/2020
+**Data de Início**: 10/07/2020
 
-**Data de Término**: 19/07/2020
+**Data de Término**: 17/07/2020
 
 **Duração**: Uma Semana
 
