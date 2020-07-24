@@ -5,5 +5,9 @@
 * [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples/wiki/Retrospectiva-Sprint-1)
 
 ### Sprint 2
-* [Planejamento]()
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-2)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples/wiki/Retrospectiva-Sprint-2)
+
+### Sprint 3
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-3)
 * [Revisão e Retrospectiva]()
