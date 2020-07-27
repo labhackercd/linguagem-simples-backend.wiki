@@ -59,7 +59,7 @@ Como houve apenas uma sprint o velocity ainda não consegue refletir de fato a q
 
 ### 1.5 Retrospectiva
 
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/Retropectiva2.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva2.png)
 
 ### 2. Análise do _Scrum Master_
 
