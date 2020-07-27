@@ -26,11 +26,11 @@ O presente documento tem como objetivos definir as ferramentas que serão utiliz
 ## 2. Ferramentas
 |Ferramenta|Versão|Descrição|
 |---|---|---|
-|Django|3.0.0|Framework para desenvolvimento backend|
+|Django|3.0.8|Framework para desenvolvimento backend|
 |React|x.x.x|Framework para desenvolvimento frontend|
-|PostgreSQL|x.x.x|Banco de dados|
-|Docker|x.x.x|Ferramenta de isolamento de ambiente|
-|Docker-Compose|x.x.x|Ferramenta de gerenciamento de containers Docker|
+|PostgreSQL|12|Banco de dados|
+|Docker|19.03.6|Ferramenta de isolamento de ambiente|
+|Docker-Compose|1.25.5|Ferramenta de gerenciamento de containers Docker|
 
 ### 2.1 Django
 Framework voltado para desenvolvimento web, utiliza-se da tecnologia de Python. A escolha desta framework se deu por ela atender todas as necessidades do cliente, ótima documentação e experiência da equipe.
