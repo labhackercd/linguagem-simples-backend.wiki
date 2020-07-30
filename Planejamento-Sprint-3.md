@@ -34,16 +34,19 @@
 
 A _sprint_ foi acordada entre o time de desenvolvimento que seria para começar o desenvolvimento das funcionalidades já validadas e mapeadas durante o desenvolvimento do protótipo, tanto no _backend_ quanto no _frontend_. As histórias foram priorizadas pelos desenvolvedores por serem consideradas bases e pre requisitos para desenvolvimento de histórias futuras do projeto. Nesta sprint as histórias do backend e frontend não possuem relações, podendo estas serem desenvolvidas de forma paralela e mais a frente será feito uma sprint para iniciar a integração das duas partes.
 
-No total foram prorizadas um total de 9 histórias, sendo 4 histórias para a equipe de frontend e 5 histórias para a equipe de backend.
+No total foram prorizadas um total de 9 histórias, sendo 4 histórias para a equipe de frontend e 5 histórias para a equipe de backend. Sendo 27 pontos para a equipe de backend e 16 pontos no frontend, com um total de 43 pontos.
+
+Entre as histórias existem dependências internas, porém foi acordado entre a equipe que seriam priorizadas mesmo com este empecilho e um esforço será feito para que não atrapalhe o andamento da sprint.
 
 ## 3. Sprint Stories
 
 ### Backend
 
-- [US01-RealizarLogin](https://github.com/labhackercd/linguagem-simples-backend/issues/9)
-- [US02-DivulgarDadosSessão](https://github.com/labhackercd/linguagem-simples-backend/issues/12)
-- [US03-AlterarStatusSessao](https://github.com/labhackercd/linguagem-simples-backend/issues/13)
-
+- [US04-PublicarAtualizacaoNoFeed](https://github.com/labhackercd/linguagem-simples-backend/issues/15)
+- [US05-ExcluirAtualizacaoNoFeed ](https://github.com/labhackercd/linguagem-simples-backend/issues/16)
+- [US07-VisualizarTVCâmaraDashboard](https://github.com/labhackercd/linguagem-simples-backend/issues/20)
+- [US08-AtualizaçõesRadioCâmara](https://github.com/labhackercd/linguagem-simples-backend/issues/22)
+- [US09-VisualizarNotíciasSECOM](https://github.com/labhackercd/linguagem-simples-backend/issues/21)
 
 ### Frontend
 
