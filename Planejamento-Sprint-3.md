@@ -28,7 +28,7 @@
 | Erivânio Vasconselos | Desenvolvedor |
 | João Paulo     |  _Scrum Master_ |
 | Teógenes Moura    | Desenvolvedor |
-| Thiago Nogueira Freire            | Desenvolvimento |
+| Thiago Nogueira Freire            | Desenvolvedor |
 
 ## 2. Priorização
 
