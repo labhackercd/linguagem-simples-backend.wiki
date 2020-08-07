@@ -18,10 +18,10 @@
 ## 1.1 Fechamento da _Sprint_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/pontosCompletoBack3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint3_issues_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/pontosCompletoFront3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint3_issues_front.png)
 
 Algumas histórias acabaram ficando como dividas técnicas para a sprint 4, sendo as do backend por motivos de força maior onde é necessário aguardar uma definição de arquitetura com os stakeholders e histórias do frontend não foram finalizadas totalmente.
 
@@ -29,20 +29,20 @@ Algumas histórias acabaram ficando como dividas técnicas para a sprint 4, send
 **OBS** Como houve a decisão de separar os repositórios do projeto em _frontend_ e _backend_, o ZenHub ferramenta utilizada para gerar as métricas de qualidade do processo de desenvolvimento gera _burndown_ por repositório. Para não haver retrabalho da equipe optou-se por deixar os _burndowns_ separados por repositório. 
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/BurnDownBack2.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint3_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/BurnDownFront2.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint3_front.png)
 
 O Burndown acabou não refletindo o real andamento do projeto, pois a ferramenta ZenHub acaba não lidando bem com a existência de dívidas técnicas no cálculo.
 
 ## 1.3 _Sprint daily commits_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/CommitsBack3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint3_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/CommitsFront3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint3_front.png)
 
 Os gráficos de _commit_ mostram que a equipe de fato começou a implementar as histórias no meio da _sprint_ devido ao estudo que foi necessário no começo da sprint, mas devido aos estudos realizados no começo da _sprint_ quando o time de desenvolvimento começou a realizar a codificação as histórias foram quase todas fechadas rapidamente. Porém os commits acabam sendo o squash merge, o que somente acontece no pull request e não reflete a realidade da realização de commits.
 
@@ -50,16 +50,16 @@ Os gráficos de _commit_ mostram que a equipe de fato começou a implementar as 
 **OBS** Do mesmo modo que o _burndown_ é separado por repositório o _velocity_ também ficou separado por repositório devido a forma como o ZenHub coleta essa métrica. 
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/VelocityBack3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/VelocityFront3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_front.png)
 
 Como houve apenas duas sprints o velocity ainda não consegue refletir de fato a quantidade de pontos que a equipe consegue entregar em uma sprint. Com o passar das sprints essa métrica mostrará quantitativamente a força de trabalho que a equipe de desenvolvimento tem.
 
 ### 1.5 Retrospectiva
 
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva_sprint_3.png)
 
 ### 2. Análise do _Scrum Master_
 
