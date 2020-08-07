@@ -50,7 +50,7 @@ Os gráficos de _commit_ mostram que a equipe de fato começou a implementar as 
 **OBS** Do mesmo modo que o _burndown_ é separado por repositório o _velocity_ também ficou separado por repositório devido a forma como o ZenHub coleta essa métrica. 
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_back.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_backend.png)
 
 ### _Frontend_
 ![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_front.png)
