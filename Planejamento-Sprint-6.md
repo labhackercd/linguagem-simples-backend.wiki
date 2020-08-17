@@ -25,8 +25,8 @@
 
 |               Membro              |           Função           |
 |:---------------------------------:|:-------------------------:|
-| Erivânio Vasconselos | Desenvolvedor |
-| João Paulo     |  _Scrum Master_ |
+| Erivânio Vasconselos | _Scrum Master_|
+| João Paulo     |  Desenvolvedor  |
 | Teógenes Moura    | Desenvolvedor |
 | Thiago Nogueira Freire            | Desenvolvedor |
 
