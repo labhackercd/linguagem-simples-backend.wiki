@@ -42,8 +42,8 @@ Entre as histórias existem dependências internas, porém foi acordado entre a 
 
 ### Backend
 
-- [TS12-DeployProdução](https://github.com/labhackercd/linguagem-simples-backend/issues/48)
 - [TS12-AdicionarEdnpointDeMonitoramento](https://github.com/labhackercd/linguagem-simples-backend/issues/50)
+- [TS13-DeployProdução](https://github.com/labhackercd/linguagem-simples-backend/issues/48)
 - [TS14-ScrapyPaginaAcompanhe](https://github.com/labhackercd/linguagem-simples-backend/issues/49)
 
 ### Frontend
