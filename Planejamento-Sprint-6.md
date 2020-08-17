@@ -42,15 +42,7 @@ Entre as histórias existem dependências internas, porém foi acordado entre a 
 
 ### Backend
 
-- [US04-PublicarAtualizacaoNoFeed](https://github.com/labhackercd/linguagem-simples-backend/issues/15)
-- [US05-ExcluirAtualizacaoNoFeed ](https://github.com/labhackercd/linguagem-simples-backend/issues/16)
-- [US07-VisualizarTVCâmaraDashboard](https://github.com/labhackercd/linguagem-simples-backend/issues/20)
-- [US08-AtualizaçõesRadioCâmara](https://github.com/labhackercd/linguagem-simples-backend/issues/22)
-- [US09-VisualizarNotíciasSECOM](https://github.com/labhackercd/linguagem-simples-backend/issues/21)
+- [TS12-DeployProdução](https://github.com/labhackercd/linguagem-simples-backend/issues/48)
+- [TS14-ScrapyPaginaAcompanhe](https://github.com/labhackercd/linguagem-simples-backend/issues/49)
 
 ### Frontend
-
-- [US01-TelaInicial](https://github.com/labhackercd/linguagem-simples-front/issues/15)
-- [US02-TelaEstudioAcompanhe](https://github.com/labhackercd/linguagem-simples-front/issues/16)
-- [US03-TelaDashboard ](https://github.com/labhackercd/linguagem-simples-front/issues/17)
-- [US04-SalvarToken JWT](https://github.com/labhackercd/linguagem-simples-front/issues/18)
