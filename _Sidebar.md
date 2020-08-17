@@ -18,3 +18,6 @@
 
 ### Sprint 5
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-5)
+
+### Sprint 6
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-6)
