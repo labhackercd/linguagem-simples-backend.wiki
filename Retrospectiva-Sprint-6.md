@@ -4,8 +4,7 @@
 
 * [1.1 Fechamento da _Sprint_](#11-fechamento-da-sprint)
 * [1.2 Gráfico de _commits_](#14-grafico-de-commits)
-* [1.3 _Velocity_](#15-velocity)
-* [1.4 Retrospectiva](#16-retrospectiva)
+* [1.3 Retrospectiva](#16-retrospectiva)
 
 [2. Análise do _Scrum Master_](#4-análise-do-scrum-master) 
 
@@ -34,7 +33,7 @@ Algumas histórias acabaram ficando como dividas técnicas para a sprint 7, send
 
 Os gráficos de _commit_ mostram que a equipe de fato começou a implementou algumas das histórias esperadas para esta semana. Devido a metodologia de _squash and merge_ dos _commits_, cada _commit_ no gráfico representa uma história. 
 
-### 1.4 Retrospectiva
+### 1.3 Retrospectiva
 
 ![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva_sprint_6.png)
 
