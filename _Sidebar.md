@@ -14,11 +14,11 @@
 
 ### Sprint 4
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-4)
-* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-5)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-4)
 
 ### Sprint 5
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-5)
-* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-4)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-5)
 
 ### Sprint 6
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-6)
