@@ -32,11 +32,11 @@
 
 ## 2. Priorização
 
-A _sprint_ foi acordada entre o time de desenvolvimento que seria para começar o desenvolvimento das funcionalidades já validadas e mapeadas durante o desenvolvimento do protótipo, tanto no _backend_ quanto no _frontend_. As histórias foram priorizadas pelos desenvolvedores por serem consideradas bases e pre requisitos para desenvolvimento de histórias futuras do projeto. Nesta sprint as histórias do backend e frontend não possuem relações, podendo estas serem desenvolvidas de forma paralela e mais a frente será feito uma sprint para iniciar a integração das duas partes.
+A _sprint_ foi acordada entre o time de desenvolvimento que seria para começar o desenvolvimento das funcionalidades já validadas e mapeadas durante o desenvolvimento do protótipo, tanto no _backend_ quanto no _frontend_. As histórias foram priorizadas pelos desenvolvedores por fazerem parte do conteúdo que deverá ser mostrado no dashboard do projeto. Nesta sprint as histórias do backend e frontend possuem relações, tornando boa parte do desenvolvimento do frontend dependendo da API do Linguagem Simples.
 
-No total foram prorizadas um total de 9 histórias, sendo 4 histórias para a equipe de frontend e 5 histórias para a equipe de backend. Sendo 27 pontos para a equipe de backend e 16 pontos no frontend, com um total de 43 pontos.
+No total foram prorizadas um total de 9 histórias, sendo 7 histórias para a equipe de frontend e 4 histórias para a equipe de backend. Sendo 28 pontos para a equipe de backend e 41 pontos no frontend, com um total de 69 pontos.
 
-Entre as histórias existem dependências internas, porém foi acordado entre a equipe que seriam priorizadas mesmo com este empecilho e um esforço será feito para que não atrapalhe o andamento da sprint.
+A API por servir como _proxy_ de alguns _endpoints_ internos da Rede Câmara, precisa ser configurada em um servidor interno e exposta na internet. A configuração de firewall e virtualização do servidor, são dependências para algumas histórias e depende de outros setores, assim podendo se tornar um empecilho.
 
 ## 3. Sprint Stories
 
@@ -45,5 +45,14 @@ Entre as histórias existem dependências internas, porém foi acordado entre a 
 - [TS12-AdicionarEdnpointDeMonitoramento](https://github.com/labhackercd/linguagem-simples-backend/issues/50)
 - [TS13-DeployProdução](https://github.com/labhackercd/linguagem-simples-backend/issues/48)
 - [TS14-ScrapyPaginaAcompanhe](https://github.com/labhackercd/linguagem-simples-backend/issues/49)
+- [TS15-AlterarTweetURL](https://github.com/labhackercd/linguagem-simples-backend/issues/52)
 
 ### Frontend
+
+- [US12-AssistirSessaoTempoReal](https://github.com/labhackercd/linguagem-simples-front/issues/49)
+- [US13-ImagensTweetsTimeline](https://github.com/labhackercd/linguagem-simples-front/issues/50)
+- [US14-NotíciasAgênciaCâmara](https://github.com/labhackercd/linguagem-simples-front/issues/51)
+- [US15-ReportagensTVCamara](https://github.com/labhackercd/linguagem-simples-front/issues/52)
+- [US16-ReportagensRadioCamara](https://github.com/labhackercd/linguagem-simples-front/issues/53)
+- [US17-ListaTwitterDeputados](https://github.com/labhackercd/linguagem-simples-front/issues/54)
+- [US18-GlossárioSECOM](https://github.com/labhackercd/linguagem-simples-front/issues/55)
