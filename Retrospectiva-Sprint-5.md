@@ -8,7 +8,7 @@
 * [1.4 _Velocity_](#15-velocity)
 * [1.5 Retrospectiva](#16-retrospectiva)
 
-[2. Análise do _Scrum Master_](#4-análise-do-scrum-master) 
+[2. Análise do _Scrum Master_](#4-análise-do-scrum-master)
 
 
 ------
@@ -18,50 +18,43 @@
 ## 1.1 Fechamento da _Sprint_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint3_issues_back.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint5_issues_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint3_issues_front.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint5_issues_front.png)
 
-Nesta sprint conseguimos finalizar todas as histórias previstas, incluindo as histórias de dívida técnica da Sprint 3. A comunicação entre os times de desenvolvimento, designer e product owner ocorreu muito bem.
+Não houve dívidas técnicas carregadas da sprint passada para esta por parte de ambas as equipes de _frontend_ e _backend_
 
-## 1.2 _Burndown_
-**OBS** Como houve a decisão de separar os repositórios do projeto em _frontend_ e _backend_, o ZenHub ferramenta utilizada para gerar as métricas de qualidade do processo de desenvolvimento gera _burndown_ por repositório. Para não haver retrabalho da equipe optou-se por deixar os _burndowns_ separados por repositório. 
+## 1.2 _Sprint daily commits_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint3_back.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint5_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint3_front.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint5_front.png)
 
-O Burndown acabou não refletindo o real andamento do projeto, pois a ferramenta ZenHub acaba não lidando bem com a existência de dívidas técnicas no cálculo.
+Os gráficos de commit por sprint não necessariamente refletem a produtividade real
+das equipes, pois é utilizado o recurso de Squash and Merge durante o desenvolvimento.
+Para ver a quantidade real de commits é necessário analisar os pull requests já fechados
+anteriormente.
 
-## 1.3 _Sprint daily commits_
+## 1.3 _Velocity_
+**OBS** A métrica _velocity_ também ficou separado por repositório devido a forma como o ZenHub coleta essa métrica.
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint3_back.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint5_backend.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint3_front.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint5_front.png)
 
-Os gráficos de _commit_ mostram que a equipe de fato começou a implementar as histórias no meio da _sprint_ devido ao estudo que foi necessário no começo da sprint, mas devido aos estudos realizados no começo da _sprint_ quando o time de desenvolvimento começou a realizar a codificação as histórias foram quase todas fechadas rapidamente. Porém os commits acabam sendo o squash merge, o que somente acontece no pull request e não reflete a realidade da realização de commits.
-Porém a equipe trabalhou de forma continua durante toda a semana, evoluindo a cada dia no desenvolvimento das histórias
+### 1.4 Retrospectiva
 
-## 1.4 _Velocity_
-**OBS** Do mesmo modo que o _burndown_ é separado por repositório o _velocity_ também ficou separado por repositório devido a forma como o ZenHub coleta essa métrica. 
-
-### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_backend.png)
-
-### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint3_front.png)
-
-Como houve apenas três sprints o velocity ainda não consegue refletir de fato a quantidade de pontos que a equipe consegue entregar em uma sprint. Com o passar das sprints essa métrica mostrará quantitativamente a força de trabalho que a equipe de desenvolvimento tem.
-
-### 1.5 Retrospectiva
-
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva_sprint_3.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva_sprint_5.png)
 
 ### 2. Análise do _Scrum Master_
 
-O time de desenvolvimento conseguiu estimar melhor as histórias para esta sprint, assim como fez uma melhor escolha na priorização das mesmas não tendo problemas de dependências entre histórias que se tornassem empecilhos para as histórias. No frontend foram realizadas histórias base para o desenvolvimento das próximas como autenticação e dashboard, e o backend conseguiu finalizar o proxy necessário para enviar dados ao frontend a partir de API's internas da câmara.
+Essa sprint foi uma das primeiras a refletir uma integração real entre ambas as equipes
+de _frontend_ e _backend_, como demonstrado na história US10-VisualizarDashboardSessão
+da equipe de _frontend_, em que foi validado o id de uma sessão junto ao backend e
+o usuário direcionado para a página correta. A comunicação com o time de design também
+ocorreu muito bem.
