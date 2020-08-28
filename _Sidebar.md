@@ -23,3 +23,8 @@
 ### Sprint 6
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-6)
 * [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-6)
+
+
+### Sprint 7
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-7)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-7)
