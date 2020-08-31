@@ -43,6 +43,8 @@ A API por servir como _proxy_ de alguns _endpoints_ internos da Rede Câmara, pr
 ### Backend
 
 - [TS13-DeployProdução](https://github.com/labhackercd/linguagem-simples-backend/issues/48) [Dívida Técnica da sprint 6]
+- [TS17-AdicionarIdSessaoCamara](https://github.com/labhackercd/linguagem-simples-backend/issues/62)
+- [TS18-ScrapeURLVideo](https://github.com/labhackercd/linguagem-simples-backend/issues/63)
 
 ### Frontend
 
