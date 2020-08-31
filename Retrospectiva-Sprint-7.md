@@ -18,10 +18,10 @@
 ## 1.1 Fechamento da _Sprint_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/pontosCompletoBack7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint7_issues_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/pontosCompletoFront7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/sprint7_issues_front.png)
 
 As histórias planejadas para a _sprint_ foram em sua maioria entregues, apenas duas histórias não foram finalizadas. Uma história de backend que dependia de atores externos e outra história de frontend que devido a má pontuação do conjunto de histórias não houve tempo hábil para ser resolvida.
  
@@ -29,35 +29,35 @@ As histórias planejadas para a _sprint_ foram em sua maioria entregues, apenas 
 **OBS** Como houve a decisão de separar os repositórios do projeto em _frontend_ e _backend_, o ZenHub ferramenta utilizada para gerar as métricas de qualidade do processo de desenvolvimento gera _burndown_ por repositório. Para não haver retrabalho da equipe optou-se por deixar os _burndowns_ separados por repositório. 
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/BurnDownBack7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint7_back.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/BurnDownFront7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/burndown_sprint7_front.png)
 
 Toda as histórias foram entregues dentro do prazo estipulado, os pontos começaram a ser queimados no meio para o fim da semana por conta de muitas das histórias demandarem um estudo inicial de como seriam feitas.
 
 ## 1.3 _Sprint daily commits_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/CommitsBack7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint7_backend.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/CommitsFront7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint7_front.png)
 
 Os gráficos de _commit_ mostram que a equipe de fato começou a implementar as histórias no meio da _sprint_ devido ao estudo que foi necessário no começo da sprint, mas devido aos estudos realizados no começo da _sprint_ quando o time de desenvolvimento começou a realizar a codificação as histórias foram quase todas fechadas rapidamente.
 
 ## 1.4 _Velocity_
 
 ### _Backend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/VelocityBack7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint7_backend.png)
 
 ### _Frontend_
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/VelocityFront7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/velocity_sprint7_frontend.png)
 
 
 ### 1.5 Retrospectiva
 
-![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva7.png)
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/retrospectiva_sprint7.png)
 
 ### 2. Análise do _Scrum Master_
 
