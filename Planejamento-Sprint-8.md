@@ -6,11 +6,11 @@
 
 **Duração**: Uma Semana
 
-**Pontos Planejados**: 
+**Pontos Planejados**: 51
 
-**Pontos Adicionados**: 
+**Pontos Adicionados**: 13
 
-**Pontos Totais**: 
+**Pontos Totais**: 64
 
 -------
 [1. Papéis](#1-papéis)
@@ -34,7 +34,7 @@
 
 Nesta sprint as histórias do backend e frontend continuam possuindo relações, tornando boa parte do desenvolvimento do frontend dependendo da API do Linguagem Simples.
 
-No total foram prorizadas um total de x histórias, sendo x histórias para a equipe de frontend e x histórias para a equipe de backend. Sendo x pontos para a equipe de backend e x pontos no frontend, com um total de x pontos.
+No total foram prorizadas um total de 8 histórias, sendo 5 histórias para a equipe de frontend e 3 histórias para a equipe de backend. Sendo 12 pontos para a equipe de backend e 52 pontos no frontend, com um total de 64 pontos.
 
 A API por servir como _proxy_ de alguns _endpoints_ internos da Rede Câmara, precisa ser configurada em um servidor interno e exposta na internet. A configuração de firewall e virtualização do servidor, são dependências para algumas histórias e depende de outros setores, assim podendo se tornar um empecilho. Ainda em processo de configuração, a dependência do servidor continua nesta sprint como dívida técnica da _sprint 6_.
 
