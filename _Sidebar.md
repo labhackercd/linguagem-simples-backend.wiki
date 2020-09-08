@@ -32,3 +32,4 @@
 
 ### Sprint 8
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-8)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-8)
