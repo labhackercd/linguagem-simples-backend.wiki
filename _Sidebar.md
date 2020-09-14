@@ -33,3 +33,12 @@
 ### Sprint 8
 * [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-8)
 * [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-8)
+
+### Sprint 9
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-9)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-9)
+
+
+### Sprint 10
+* [Planejamento](https://github.com/labhackercd/linguagem-simples-backend/wiki/Planejamento-Sprint-10)
+* [Revisão e Retrospectiva](https://github.com/labhackercd/linguagem-simples-backend/wiki/Retrospectiva-Sprint-10)
