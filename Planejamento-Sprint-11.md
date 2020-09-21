@@ -33,6 +33,7 @@
 ## 2. Priorização
 
 Nesta sprint foram priorizadas quatro histórias pela equipe de frontend e somente uma história para  a equipe do backend. O backend só possui uma história pois já finalizou o escopo previsto para o projeto sob sua responsabilidade, tendo nessa sprint somente um pequeno ajuste no painel de administração da aplicação.
+
 O front end priorizou funcionalidades que ainda faltam ser implementadas assim como o ajuste de bugs encontrados ao longo do projeto que foram mapeados.
 
 ## 3. Sprint Stories
