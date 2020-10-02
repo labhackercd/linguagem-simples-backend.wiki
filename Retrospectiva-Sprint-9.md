@@ -40,6 +40,7 @@ As histórias planejadas para a _sprint_ foram todas entregues em sua maioria fi
 ![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint9_back.png)
 
 ### _Frontend_
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/commits_sprint9_front.png)
 
 O gráfico de _commit_ do backend mostra que as _issues_ cadastradas foram feitas mais do meio pro fim da semana. O motivo de terem sido feitas mais pro fim da semana é que no começo da semana foram feitas as configurações do servidor, que não geram _commits_ no Github entetanto demandam um tempo considerável pra serem executadas. Já no _frontend_ algumas histórias foram aceitas sem testes, pois era necessário entregar a história e um dos membros da equipe não tinha familiaridade com testes para testá-la em tempo hábil.
 
@@ -58,9 +59,6 @@ O gráfico de _commit_ do backend mostra que as _issues_ cadastradas foram feita
 
 ### 2. Análise do _Scrum Master_
 
-A história de deploy no servidor foi finalmente finalizada o que possibilitou um desenvolvimento mais tranquilo por parte do _frontend_, agora não é mais necessário _mockar_ os dados. .
+A história de deploy no servidor foi finalmente finalizada o que possibilitou um desenvolvimento mais tranquilo por parte do _frontend_, agora não é mais necessário _mockar_ os dados. Os problemas relacionados aos testes em histórias do _frontend_ continuou nessa _sprint_, foram adicionados mais testes entretanto a cobertura de código ainda permaneceu a baixo dos 70%. Foi conversado com o time de desenvolvimento que seria necessário mudar algumas abordagens para melhorar isso para as próximas _sprints_
 
-Nas histórias do front houve uma queda na cobertura de testes, como solução foram criadas duas novas histórias para refatoração do código a [TS12-RefatorarTimeline](https://github.com/labhackercd/linguagem-simples-front/pull/75) e a [TS12-RefatorarTimelineAux](https://github.com/labhackercd/linguagem-simples-front/pull/79), as conclusões e explicações sobre a queda de corbertura e da manutenabilidade foram explicadas nos comentários das _issues_:
-[Comentário 1](https://github.com/labhackercd/linguagem-simples-front/pull/75#issuecomment-685975064)
-[Comentário 2](https://github.com/labhackercd/linguagem-simples-front/pull/79#issuecomment-687367239)
-[Comentário 3](https://github.com/labhackercd/linguagem-simples-front/pull/67#issuecomment-683033803)
+Uma das histórias do _frontend_ não foi entregue devido a não ter tido os testes necessários para ser aprovada. Essa história ficará como dívida técnica para a próxima _sprint_. É uma história que durante o desenvolvimento levantou alguns pontos importantes que apontam a necessidade de uma refatoração na arquitetura dos componentes da timeline. Existem padrões de projeto como o _Observer_ que consegue atender a necessidade da timeline e é algo que já é adotado na área da programação a tempo.
