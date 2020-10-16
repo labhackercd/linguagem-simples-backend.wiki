@@ -2,7 +2,7 @@
 | Data        | Versão           | Descrição  |  Autor
 | ------------- |:-------------:| :-------------:| -----:|
 | 10/07         | 1.0           | Estrutura básica do Documento | Teo |
-| 16/10         | 1.0           | Estrutura básica do Documento | Teo |
+| 16/10         | 1.1           | Diagrama de classes | Erivânio |
 
 ## Sumário
 
@@ -117,9 +117,14 @@ As principais classes do ponto de vista da arquitetura do software e as implemen
 Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da arquitetura do sistema.
 
 ### 5.3 Design Significativo do Ponto de Vista da Arquitetura
-Descrição das principais camadas do sistema e suas classes:
+O sistema possui basicamente uma camada, que chamamos de Sessão Plenária. Nela temos três classes que herdaram do _TimestampedMixin_ os campos com a hora da criação e modificação.
+A _SavedContent_ são os conteúdos salvos para serem utilizados na sessão, estes conteúdos possuem basicamente um link, título e id.
+A _Publication_ será qualquer publicação que entre na _timeline_ do que está acontecendo na sessão.
+A _PlenarySession_ é a principal classe que irá conter todos os metadados da sessão planária, os conteúdos salvos e as publicações. 
 
 Diagrama de Classes
+
+![](https://raw.githubusercontent.com/wiki/labhackercd/linguagem-simples/images/diagrama_classe.png)
 
 ## 6. Desempenho
 
