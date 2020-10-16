@@ -27,7 +27,7 @@ O presente documento tem como objetivos definir as ferramentas que serão utiliz
 |Ferramenta|Versão|Descrição|
 |---|---|---|
 |Django|3.0.8|Framework para desenvolvimento backend|
-|React|x.x.x|Framework para desenvolvimento frontend|
+|React|16.13.1|Framework para desenvolvimento frontend|
 |PostgreSQL|12|Banco de dados|
 |Docker|19.03.6|Ferramenta de isolamento de ambiente|
 |Docker-Compose|1.25.5|Ferramenta de gerenciamento de containers Docker|
