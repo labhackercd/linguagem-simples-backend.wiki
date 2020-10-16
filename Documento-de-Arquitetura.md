@@ -2,6 +2,7 @@
 | Data        | Versão           | Descrição  |  Autor
 | ------------- |:-------------:| :-------------:| -----:|
 | 10/07         | 1.0           | Estrutura básica do Documento | Teo |
+| 16/10         | 1.0           | Estrutura básica do Documento | Teo |
 
 ## Sumário
 
@@ -99,15 +100,13 @@ O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Fi
 
 ## 4. Visão de Caso de Uso
 
+Os Casos de Uso estão documentando em histórias do usuário como issues do projeto.
+
 ### 4.1 Atores
 
 Repórteres - São os jornalistas que estarão acompanhando o dia a dia das discussões da casa e enviarão materiais para serem postados no dashboard. Utilizarão primariamente o celular para enviar conteúdo.
 
 Editores - Membros da equipe com acesso de edição ao dashboard, o que significa que terão o poder de fazer a curadoria dos materiais que serão disponibilizados aos usuários, o que engloba tanto os fornecidos pelos repórteres quanto as fontes externas de informação (por exemplo, o Twitter). 
-
-### 4.2 Diagrama de Casos de Usos
-
-### 4.3 Descrições de Casos de Uso
 
 ## 5. Visão Lógica
 
