@@ -100,7 +100,7 @@ O sistema vai ser suportado nos navegadores Google Chrome 60, Safari, Mozilla Fi
 
 ## 4. Visão de Caso de Uso
 
-Os Casos de Uso estão documentando em histórias do usuário como issues do projeto.
+Os Casos de Uso estão documentados como histórias do usuário nas issues do projeto.
 
 ### 4.1 Atores
 
