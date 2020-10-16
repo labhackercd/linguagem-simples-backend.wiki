@@ -118,8 +118,11 @@ Visão geral da aplicação do ponto de vista de pacotes e aplicativos dentro da
 
 ### 5.3 Design Significativo do Ponto de Vista da Arquitetura
 O sistema possui basicamente uma camada, que chamamos de Sessão Plenária. Nela temos três classes que herdaram do _TimestampedMixin_ os campos com a hora da criação e modificação.
+
 A _SavedContent_ são os conteúdos salvos para serem utilizados na sessão, estes conteúdos possuem basicamente um link, título e id.
+
 A _Publication_ será qualquer publicação que entre na _timeline_ do que está acontecendo na sessão.
+
 A _PlenarySession_ é a principal classe que irá conter todos os metadados da sessão planária, os conteúdos salvos e as publicações. 
 
 Diagrama de Classes
