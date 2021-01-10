@@ -34,7 +34,7 @@
 
 A _sprint_ foi acordada entre o time de desenvolvimento que seria utilizada para realizar toda a configuração inicial de _Devops_ dos repositórios tanto de _backend_ quanto de _frontend_. Como o protótipo necessitou de correção devido a solicitações do _Product Owner Externo_ e também devido a pontos levantados nos testes de usuário a _sprint_ não teve como iniciar já com histórias de usuário. Foram mapeadas no inicio da sprint 8 histórias, sendo 4 referentes a _backend_ e 4 de _frontend_.
 
-As históris forma para configuração de análise de código estática, implementação de integração contínua e configuração inicial da arquitetura que foi pensada para a solução. Foi definido que para realizar a construção deste projeto seria utilizado Docker para o isolamento de ambiente e também ficou definido que os testes deveriam ser executados dentro do mesmo ambiente.
+As histórias foram para configuração de análise de código estática, implementação de integração contínua e configuração inicial da arquitetura que foi pensada para a solução. Foi definido que para realizar a construção deste projeto seria utilizado Docker para o isolamento de ambiente e também ficou definido que os testes deveriam ser executados dentro do mesmo ambiente.
 
 
 ## 3. Sprint Stories
